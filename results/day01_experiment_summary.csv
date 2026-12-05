@@ -1,0 +1,4 @@
+experiment,context_length,prediction_length,output_rows,inference_seconds,mean_interval_width
+A_reference,336,24,24,0.3275439999997616,10.795629
+B_long_horizon,336,168,168,0.03516480000689626,10.932872
+C_short_context,12,24,24,0.030261199979577214,63.479633

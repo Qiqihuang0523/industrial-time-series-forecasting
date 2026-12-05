@@ -77,3 +77,27 @@ terminology-friendly and evidence-based evaluation.
 - https://github.com/amazon-science/chronos-forecasting
 - https://arxiv.org/abs/2510.15821
 - https://archive.ics.uci.edu/dataset/851/steel+industry+energy+consumption
+
+## Progress Log
+
+### Day 1 - Completed
+
+Completed:
+
+- Independent repository and Python environment.
+- GPU-enabled PyTorch and Chronos-2 installation.
+- First zero-shot probabilistic forecast.
+- Context-length and forecast-horizon experiments.
+- Model caching and input debugging.
+- Forecast visualization and output validation.
+
+Results: docs/DAY01_RESULTS.md
+
+Remaining evaluation tasks:
+
+- Real-world industrial forecasting.
+- Seasonal Naive baseline comparison.
+- Forecast accuracy and interval calibration.
+- Multivariate and covariate-informed forecasting.
+
+Next: Day 2 - Model Architecture & Core Mechanisms.
